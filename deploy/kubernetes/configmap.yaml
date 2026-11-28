@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: df-m-py03-reading-shelves-ae2a025c3bd0440c-config
+  namespace: deployflow-test
+  labels:
+    app.kubernetes.io/name: df-m-py03-reading-shelves-ae2a025c3bd0440c
+    app.kubernetes.io/managed-by: deployflow
+    app.kubernetes.io/instance: ae2a025c-3bd0-440c-94e4-d4e2e393fad8
+data:
+  PORT: '8203'
+  HOST: 0.0.0.0
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONUNBUFFERED: '1'
